@@ -6,7 +6,7 @@ Static HTML site on GitHub Pages. Each client has its own folder (`dermalux-docu
 
 - People asking for edits may not be technical. Reply in the language they write in, in plain words, and say what will change on the page.
 - Edit only the client folder you were asked about. Never touch another client's folder, `CNAME`, `robots.txt` or the root `index.html` unless asked.
-- Never push to `main`. Work on a branch and leave it ready for a pull request. The person merges it on GitHub.
+- Never push directly to `main`. Work on a branch and open a pull request. Then summarise the change in plain words and ask "Do you want me to publish it?". If the person says yes, merge the pull request yourself (`gh api -X PUT repos/marketingrefindable/learn-refindable/pulls/NUMBER/merge -f merge_method=squash`) and confirm it is merged. If the merge is refused, give them the pull request link and tell them to click Merge pull request.
 - Change only what was asked. Keep the existing layout, colours, fonts and CSS classes. No redesigns and no rewriting of nearby text.
 - Don't invent HubSpot steps, names, stages or numbers. If something is missing, ask.
 - This repository is public. No passwords, tokens, customer data or internal notes, in files or commit messages.
