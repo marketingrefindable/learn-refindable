@@ -57,6 +57,8 @@ nav .nav-search input::placeholder{color:rgba(255,255,255,.35)}
 .co-r{background:rgba(231,76,60,.07);border-left:4px solid var(--r)}.co-r .tg{color:var(--r)}
 .video-embed{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.08);background:var(--d);margin:14px 0}
 .video-embed iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none}
+.video-embed video{position:absolute;top:0;left:0;width:100%;height:100%;border:none;background:#000}
+.video-embed.video-mp4{padding-bottom:62.5%}
 footer{text-align:center;padding:32px 24px 24px;color:var(--tl);font-size:.72em;border-top:1px solid var(--bd);max-width:860px;margin:0 auto}footer span{color:var(--o);font-weight:700}
 .fields-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
 .field-item{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#fff;border:1px solid var(--bd);border-radius:8px;font-size:.82em}
@@ -298,12 +300,13 @@ nav .brand{font-family:Georgia,serif;font-weight:700;color:#fff;font-size:1.05em
 <!-- V WORKING -->
 <div class="sh" id="working"><div class="nm">V</div><h2>Working a new lead</h2></div><div class="sl"></div>
 <p class="desc">From the first look at a lead to the first conversation.</p>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/03-review-a-lead-before-you-call.mp4" title="Review a lead before you call"></video></div>
 <div class="st"><div class="st-h"><span class="st-n">1</span><span class="st-t">Review the lead before you call</span></div><div class="st-b">On the lead record you'll find the enquiry form, the device they're interested in, the source, the lead type and the company. Check the activity in the middle too.</div></div>
 <div class="st"><div class="st-h"><span class="st-n">2</span><span class="st-t">Make first contact within 24 hours</span></div><div class="st-b">Call, email or WhatsApp from the lead record.</div></div>
 <div class="st"><div class="st-h"><span class="st-n">3</span><span class="st-t">Log it</span></div><div class="st-b">If you don't log it, the lead stays at New and counts as uncontacted. See <a href="#logging">Logging your activity</a>.</div></div>
 <div class="st"><div class="st-h"><span class="st-n">4</span><span class="st-t">Move it to Connected when you've spoken to them</span></div><div class="st-b">HubSpot doesn't know a call went well. Change the stage yourself.</div></div>
 <div class="ss"><h3>Lead stages</h3></div>
-<div class="video-embed"><iframe src="https://www.loom.com/embed/a98f5a9ec6a343c494060b84fd906d1a" allowfullscreen loading="lazy" title="How your lead moves stage"></iframe></div>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/08-how-your-lead-moves-stage.mp4" title="How your lead moves stage"></video></div>
 <div class="tbl-wrap"><table class="tbl">
 <tr><th>Stage</th><th>What it means</th><th>Who moves it</th></tr>
 <tr><td><strong>New</strong></td><td>Assigned to you, not contacted yet</td><td>HubSpot</td></tr>
@@ -328,6 +331,7 @@ nav .brand{font-family:Georgia,serif;font-weight:700;color:#fff;font-size:1.05em
 
 <div class="ss"><h3>Qualify a lead</h3>
 <p class="desc">When it's a real buyer, create a deal from the lead record. HubSpot then moves the lead to <strong>Qualified</strong> and the contact becomes a sales qualified lead.</p></div>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/12-qualify-a-lead.mp4" title="Qualify a lead"></video></div>
 <div class="co co-p"><div class="tg">Not live yet</div>HubSpot will create the deal for you when you move a lead to Qualified. Until then, create the deal yourself.</div>
 
 <div class="ss"><h3>Disqualify a lead with a reason</h3>
@@ -339,31 +343,91 @@ nav .brand{font-family:Georgia,serif;font-weight:700;color:#fff;font-size:1.05em
 <!-- VII DEAL -->
 <div class="sh" id="deal"><div class="nm">VII</div><h2>Your new deal</h2></div><div class="sl"></div>
 <p class="desc">What to check once the deal exists.</p>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/18-the-new-deal-record.mp4" title="The new deal record"></video></div>
 <div class="ss"><h3>Check your deal</h3>
 <p class="desc">After you create the deal, check the deal type, owner, amount, close date and products, and that the contact and company are associated.</p></div>
+
+<div class="ss"><h3>What HubSpot asks for</h3></div>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/14-move-a-deal-forward.mp4" title="Move a deal forward"></video></div>
 <div class="co co-p"><div class="tg">Not live yet</div>What to capture on every new deal (clinic type, reason for buying, devices they use today, size), with a video.</div>
 
 
 <!-- VIII CLOSING -->
 <div class="sh" id="closing"><div class="nm">VIII</div><h2>Moving the deal to close</h2></div><div class="sl"></div>
-<p class="desc">What HubSpot reminds you about while a deal is open.</p>
-<div class="ss"><h3>Reminders HubSpot sends you</h3></div>
+<p class="desc">A deal closes as won when the device is delivered, not when the quote is signed.</p>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/13-the-sales-pipeline.mp4" title="The sales pipeline"></video></div>
+<div class="ss"><h3>Deal stages</h3></div>
+<div class="tbl-wrap"><table class="tbl">
+<tr><th>Stage</th><th>What it means</th><th>Who moves it</th></tr>
+<tr><td><strong>Contacted</strong> (5%)</td><td>Where every new deal starts</td><td>You</td></tr>
+<tr><td><strong>Discovery</strong> (10%)</td><td>You fill in what they need and how they want to pay</td><td>You</td></tr>
+<tr><td><strong>Demo / Follow-up meeting</strong> (30%)</td><td>After the demo or follow-up meeting</td><td>You</td></tr>
+<tr><td><strong>Negotiation</strong> (50%)</td><td>Quote sent</td><td>HubSpot, when you publish a quote</td></tr>
+<tr><td><strong>Invoiced</strong> (75%)</td><td>Quote signed on a finance deal</td><td>HubSpot, when the quote is signed</td></tr>
+<tr><td><strong>Finance validated</strong> (85%)</td><td>Payment or finance confirmed</td><td>Sales Admin</td></tr>
+<tr><td><strong>Delivery requested</strong> (95%)</td><td>Delivery is being arranged</td><td>You don't need to move it</td></tr>
+<tr><td><strong>Delivery completed (Closed won)</strong> (100%)</td><td>Device delivered</td><td>You don't need to move it</td></tr>
+<tr><td><strong>Nurture</strong> (1%)</td><td>Not now, but worth coming back to</td><td>You</td></tr>
+<tr><td><strong>Closed lost</strong> (0%)</td><td>Not going ahead</td><td>You</td></tr>
+</table></div>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/15-nurture-or-close-lost-a-deal.mp4" title="Nurture or close lost a deal"></video></div>
+
+<div class="ss"><h3>Finance and cash deals</h3>
+<p class="desc">They take different routes after the quote.</p></div>
+<div class="tbl-wrap"><table class="tbl">
+<tr><th>Type of deal</th><th>Route</th></tr>
+<tr><td><strong>Finance deal</strong></td><td>Negotiation, then Invoiced, then Finance validated</td></tr>
+<tr><td><strong>Cash deal</strong></td><td>Negotiation, then straight to Finance validated</td></tr>
+</table></div>
+
+<div class="ss"><h3>Fields HubSpot asks for later in the deal</h3>
+<p class="desc">If a field is missing, the stage won't change until you fill it in.</p></div>
+<div class="tbl-wrap"><table class="tbl">
+<tr><th>When the deal moves to</th><th>You fill in</th></tr>
+<tr><td><strong>Negotiation</strong></td><td>Proposed delivery date. Finance application status too, if the preferred payment type is Finance Deal</td></tr>
+<tr><td><strong>Nurture</strong></td><td>Nurture reason, Nurture follow-up date</td></tr>
+<tr><td><strong>Closed lost</strong></td><td>Closed lost reason, Closed lost follow-up</td></tr>
+</table></div>
+<p class="desc">Quote signed date fills in on its own when the customer signs.</p>
+
+<div class="ss"><h3>Your deal views</h3>
+<p class="desc">Open Deals and pick a view. Click a deal name to open the record.</p></div>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/19-your-deal-views.mp4" title="Your deal views"></video></div>
+<div class="tbl-wrap"><table class="tbl">
+<tr><th>View</th><th>What it shows</th></tr>
+<tr><td><strong>My open deals (board)</strong></td><td>Your open deals by stage.</td></tr>
+<tr><td><strong>My deals to follow up</strong></td><td>Open deals with no next activity. Nurture deals are left out.</td></tr>
+<tr><td><strong>My quotes out for signature</strong></td><td>Deals in Negotiation with no Quote signed date yet.</td></tr>
+<tr><td><strong>My deals closing this month</strong></td><td>Open deals with a close date this month.</td></tr>
+<tr><td><strong>My deals to update</strong></td><td>Open deals with no amount, no close date or a close date in the past.</td></tr>
+</table></div>
+
+<div class="ss"><h3>Reminders and tasks HubSpot sends you</h3></div>
 <div class="tbl-wrap"><table class="tbl">
 <tr><th>When</th><th>What happens</th></tr>
-<tr><td>A deal has no logged activity for 7 days</td><td>You get an email asking you to log the next step, update the stage or close the deal.</td></tr>
+<tr><td>You publish a quote and the deal has no Proposed delivery date</td><td>The deal stays where it is and you get a task to add the date. Add it and move the deal to Negotiation.</td></tr>
 <tr><td>A quote has been out for signature for 48 hours</td><td>You get an email to follow up with the customer.</td></tr>
 <tr><td>The quote is still unsigned 7 days later</td><td>You get a second email, and Kelly gets a copy.</td></tr>
+<tr><td>A deal has no logged activity for 7 days</td><td>You get an email asking you to log the next step, update the stage or close the deal. Deals in Nurture are left out.</td></tr>
+<tr><td>A Try to Buy trial ends in 2 days</td><td>You get a task.</td></tr>
+<tr><td>A Nurture deal reaches its follow-up date</td><td>You get a task to get back in touch.</td></tr>
 </table></div>
-<div class="co co-p"><div class="tg">Not live yet</div>Deal stages and how to close a deal won or lost. Added once the new sales pipeline is approved.</div>
 
 
 <!-- IX LOGGING -->
 <div class="sh" id="logging"><div class="nm">IX</div><h2>Logging your activity</h2></div><div class="sl"></div>
 <p class="desc">When you log a call, email, meeting or message, the lead moves from New to Attempting and the activity counts in your numbers.</p>
 <div class="ss"><h3>Log from the computer</h3></div>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/05-log-a-call-and-its-outcome.mp4" title="Log a call and its outcome"></video></div>
 <div class="st"><div class="st-h"><span class="st-n">1</span><span class="st-t">Open the lead</span></div><div class="st-b">From any of your lead views.</div></div>
 <div class="st"><div class="st-h"><span class="st-n">2</span><span class="st-t">Pick what you did</span></div><div class="st-b">Use the buttons at the top of the record: Call, Email, Meeting, or Log for something that happened outside HubSpot, like a WhatsApp chat.</div></div>
 <div class="st"><div class="st-h"><span class="st-n">3</span><span class="st-t">Add the outcome and a short note</span></div><div class="st-b">Who you spoke to, what they need, what happens next. Other people will read it, so keep it short.</div></div>
+<div class="ss"><h3>Log an Instagram or Facebook message</h3></div>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/07-log-an-instagram-or-facebook-message.mp4" title="Log an Instagram or Facebook message"></video></div>
+
+<div class="ss"><h3>A new contact from social, without an email yet</h3></div>
+<div class="video-embed video-mp4"><video controls preload="metadata" playsinline src="videos/16-create-a-contact-from-social.mp4" title="Create a contact from social"></video></div>
+
 <div class="ss"><h3>Log from your phone</h3>
 <p class="desc">On the road, use the HubSpot mobile app. Open the contact and tap Call, or Log Activity for a call or chat that happened outside the app. Choose the outcome and save.</p></div>
 <div class="shot-row"><figure class="shot"><img src="img/mobile-record.png" alt="A contact in the mobile app" loading="lazy"><figcaption>A contact in the mobile app</figcaption></figure>
@@ -422,7 +486,7 @@ nav .brand{font-family:Georgia,serif;font-weight:700;color:#fff;font-size:1.05em
 
 </div>
 
-<footer>Dermalux x <span>Refindable</span> &middot; HubSpot Learning Hub &middot; Last updated December 2026</footer>
+<footer>Dermalux x <span>Refindable</span> &middot; HubSpot Learning Hub &middot; Last updated January 2027</footer>
 
 <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
 
